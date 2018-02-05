@@ -1,0 +1,4 @@
+--add text with empty char as the last letter to nvarchar(800) field
+-- select that row and search with out empty char at last, it gives you that row
+-- select that row and search with empty char at last, it gives you that row
+-- select that row and search with more empty chars at the end, it gives you that row
